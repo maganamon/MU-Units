@@ -1,0 +1,100 @@
+$date
+	Thu Apr 23 14:17:54 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mcu_v1_tb $end
+$var wire 64 ! sOutput [63:0] $end
+$var reg 32 " in_dataA [31:0] $end
+$var reg 32 # in_dataB [31:0] $end
+$var reg 1 $ sStart $end
+$scope module UUT $end
+$var wire 32 % data_a [31:0] $end
+$var wire 32 & data_b [31:0] $end
+$var wire 64 ' out_data [63:0] $end
+$var wire 1 $ start $end
+$var reg 64 ( M [63:0] $end
+$var reg 32 ) Q [31:0] $end
+$var reg 64 * Result [63:0] $end
+$var reg 5 + count [4:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx +
+b0 *
+b0 )
+b0 (
+b0 '
+b0 &
+b0 %
+0$
+b0 #
+b0 "
+b0 !
+$end
+#10000
+b1011011 !
+b1011011 '
+b1011011 *
+b11 +
+b0 )
+b1101000 (
+1$
+b111 #
+b111 &
+b1101 "
+b1101 %
+#20000
+b111 )
+b1101 (
+b0 !
+b0 '
+b0 *
+0$
+#30000
+b101101101110110000100 !
+b101101101110110000100 '
+b101101101110110000100 *
+b1001 +
+b0 )
+b1000110010100000000000 (
+1$
+b101001101 #
+b101001101 &
+b1000110010100 "
+b1000110010100 %
+#40000
+b101001101 )
+b1000110010100 (
+b0 !
+b0 '
+b0 *
+0$
+#50000
+b11111111111111111111111111111111 !
+b11111111111111111111111111111111 '
+b11111111111111111111111111111111 *
+b10010 +
+b0 )
+b101010101010101000000000000000000 (
+1$
+b110000000000000011 #
+b110000000000000011 &
+b101010101010101 "
+b101010101010101 %
+#60000
+b110000000000000011 )
+b101010101010101 (
+b0 !
+b0 '
+b0 *
+0$
